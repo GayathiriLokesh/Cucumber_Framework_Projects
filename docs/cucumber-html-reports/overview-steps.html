@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+
+<script src="js/jquery.min.js"></script>
+<script src="js/jquery.tablesorter.min.js"></script>
+<script src="js/Chart.min.js"></script>
+<script src="js/moment.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+
+<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css"/>
+<link rel="stylesheet" href="css/cucumber.css" type="text/css"/>
+<link rel="stylesheet" href="css/font-awesome.min.css"/>
+<link rel="shortcut icon" href="images/favicon.png"/>
+
+<script>
+$(document).ready(function() {
+    // this will tell tablesorter to try looking for the data-value attribute
+    // if present, it'll sort by that instead
+    // otherwise, it'll sort by the text content of the table cell
+    $("#tablesorter").tablesorter({
+        textAttribute: 'data-value',
+        // ignores the first row of the header, the 'scenario', 'steps', since
+        // sorting those doesn't make sense
+        selectorHeaders: '> thead tr:not(.dont-sort) th',
+        // use a stable sort
+        sortStable: true
+    });
+});
+</script>
+
+
+
+
+
+
+
+
+
+
+
+<title>Cucumber Reports (no 1) - Steps Overview</title>
+
+</head>
+<body>
+
+<nav class="navbar navbar-default navbar-fixed-top" id="navigation">
+  <div class="container-fluid">
+    <div class="collapse navbar-collapse">
+      <p class="navbar-text navbar-left">Cucumber Report</p>
+      <ul class="nav navbar-nav navbar-right">
+        <li role="presentation" ><a href="overview-features.html">Features</a></li>
+        <li role="presentation" ><a href="overview-tags.html">Tags</a></li>
+        <li role="presentation"     class="active" ><a href="overview-steps.html">Steps</a></li>
+        <li role="presentation" ><a href="overview-failures.html">Failures</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<div class="container-fluid">
+  <div class="col-md-5 col-md-offset-1">
+
+<table class="table table-bordered" id="build-info">
+  <thead>
+    <tr>
+      <th>Project</th>
+        <th>Number</th>
+      <th>Date</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr class="info">
+      <td>CucumberFrameworkProject</td>
+        <td>1</td>
+      <td>17 Feb 2026, 17:31</td>
+    </tr>
+  </tbody>
+</table>
+
+  </div>
+  <div class="col-md-3 col-md-offset-2">
+  </div>
+</div>
+
+
+<div id="report-lead" class="container-fluid">
+  <div class="col-md-10 col-md-offset-1">
+    <h2>Steps Statistics</h2>
+      <p>The following graph shows step statistics for this build. Below list is based on results.
+ step does not provide information about result then is not listed below.
+ Additionally @Before and @After are not counted because they are part of the scenarios, not steps.</p>
+  </div>
+</div>
+
+<div class="container-fluid" id="report">
+  <div class="row">
+    <div class="col-md-10 col-md-offset-1">
+      <table id="tablesorter" class="stats-table table-hover">
+
+        <thead>
+          <tr class="header">
+            <th>Implementation</th>
+            <th>Occurrences</th>
+            <th>Average duration</th>
+            <th>Max duration</th>
+            <th>Total durations</th>
+            <th>Ratio</th>
+          </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+              <td class="location">steps.AddEmployeeSteps.admin_adds_employee_using_details(io.cucumber.datatable.DataTable)</td>
+              <td>4</td>
+              <td class="duration" data-value="1074992675">1.074</td>
+              <td class="duration" data-value="1074992675">1.179</td>
+              <td class="duration" data-value="4299970700">4.299</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.AddEmployeeSteps.admin_clicks_on_save_button()</td>
+              <td>4</td>
+              <td class="duration" data-value="365882075">0.365</td>
+              <td class="duration" data-value="365882075">0.423</td>
+              <td class="duration" data-value="1463528300">1.463</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.AddEmployeeSteps.admin_navigates_to_add_employee_page()</td>
+              <td>4</td>
+              <td class="duration" data-value="4733539450">4.733</td>
+              <td class="duration" data-value="4733539450">4.936</td>
+              <td class="duration" data-value="18934157800">18.934</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.AddEmployeeSteps.admin_user_is_logged_into_hrms_application()</td>
+              <td>4</td>
+              <td class="duration" data-value="3507727950">3.507</td>
+              <td class="duration" data-value="3507727950">3.655</td>
+              <td class="duration" data-value="14030911800">14.030</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.AddEmployeeSteps.employee_record_should_be_visible_in_employee_list()</td>
+              <td>2</td>
+              <td class="duration" data-value="15002862250">15.002</td>
+              <td class="duration" data-value="15002862250">15.162</td>
+              <td class="duration" data-value="30005724500">30.005</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.AddEmployeeSteps.required_message_should_be_displayed_for_first_name()</td>
+              <td>1</td>
+              <td class="duration" data-value="947949000">0.947</td>
+              <td class="duration" data-value="947949000">0.947</td>
+              <td class="duration" data-value="947949000">0.947</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.AddEmployeeSteps.required_message_should_be_displayed_for_last_name()</td>
+              <td>1</td>
+              <td class="duration" data-value="942058700">0.942</td>
+              <td class="duration" data-value="942058700">0.942</td>
+              <td class="duration" data-value="942058700">0.942</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.AddEmployeeSteps.system_should_generate_a_unique_employee_id()</td>
+              <td>2</td>
+              <td class="duration" data-value="5173891800">5.173</td>
+              <td class="duration" data-value="5173891800">5.209</td>
+              <td class="duration" data-value="10347783600">10.347</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.Hooks.end(io.cucumber.java.Scenario)</td>
+              <td>8</td>
+              <td class="duration" data-value="1467767850">1.467</td>
+              <td class="duration" data-value="1467767850">2.377</td>
+              <td class="duration" data-value="11742142800">11.742</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.Hooks.start()</td>
+              <td>8</td>
+              <td class="duration" data-value="7285923825">7.285</td>
+              <td class="duration" data-value="7285923825">11.376</td>
+              <td class="duration" data-value="58287390600">58.287</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_clicks_on_login_button()</td>
+              <td>4</td>
+              <td class="duration" data-value="353838850">0.353</td>
+              <td class="duration" data-value="353838850">0.411</td>
+              <td class="duration" data-value="1415355400">1.415</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_enters_empty_username_and_valid_password()</td>
+              <td>1</td>
+              <td class="duration" data-value="1175506200">1.175</td>
+              <td class="duration" data-value="1175506200">1.175</td>
+              <td class="duration" data-value="1175506200">1.175</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_enters_invalid_username_and_password()</td>
+              <td>1</td>
+              <td class="duration" data-value="1018788100">1.018</td>
+              <td class="duration" data-value="1018788100">1.018</td>
+              <td class="duration" data-value="1018788100">1.018</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_enters_valid_admin_username_and_empty_password()</td>
+              <td>1</td>
+              <td class="duration" data-value="1149223200">1.149</td>
+              <td class="duration" data-value="1149223200">1.149</td>
+              <td class="duration" data-value="1149223200">1.149</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_enters_valid_admin_username_and_password()</td>
+              <td>1</td>
+              <td class="duration" data-value="1145243500">1.145</td>
+              <td class="duration" data-value="1145243500">1.145</td>
+              <td class="duration" data-value="1145243500">1.145</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_is_able_to_login_successfully()</td>
+              <td>1</td>
+              <td class="duration" data-value="2151460200">2.151</td>
+              <td class="duration" data-value="2151460200">2.151</td>
+              <td class="duration" data-value="2151460200">2.151</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_should_be_able_to_correct_inputs_and_try_login_again()</td>
+              <td>3</td>
+              <td class="duration" data-value="1039482966">1.039</td>
+              <td class="duration" data-value="1039482966">1.129</td>
+              <td class="duration" data-value="3118448900">3.118</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_should_see_invalid_credentials_message()</td>
+              <td>1</td>
+              <td class="duration" data-value="1409074400">1.409</td>
+              <td class="duration" data-value="1409074400">1.409</td>
+              <td class="duration" data-value="1409074400">1.409</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_should_see_required_message_for_password()</td>
+              <td>1</td>
+              <td class="duration" data-value="147151000">0.147</td>
+              <td class="duration" data-value="147151000">0.147</td>
+              <td class="duration" data-value="147151000">0.147</td>
+              <td class="passed">100.00%</td>
+            </tr>
+            <tr>
+              <td class="location">steps.LoginValidationSteps.user_should_see_required_message_for_username()</td>
+              <td>1</td>
+              <td class="duration" data-value="80759100">0.080</td>
+              <td class="duration" data-value="80759100">0.080</td>
+              <td class="duration" data-value="80759100">0.080</td>
+              <td class="passed">100.00%</td>
+            </tr>
+        </tbody>
+
+        <tfoot class="total">
+          <tr>
+            <td>20</td>
+            <td>53</td>
+            <td class="duration">3.090</td>
+            <td class="duration">58.287</td>
+            <td class="duration">2:43.812</td>
+            <td>Totals</td>
+          </tr>
+        </tfoot>
+
+      </table>
+    </div>
+  </div>
+</div>
+
+
+<nav class="navbar navbar-default" id="footer">
+  <div class="container-fluid">
+    <p class="navbar-text navbar-right">
+        <small>generate Cucumber HTML reports via:&nbsp;</small>
+        <a class="navbar-link" href="https://github.com/jenkinsci/cucumber-reports-plugin">Jenkins Plugin</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-reporting">Standalone</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/cucumber-sandwich">Sandwich</a> |
+        <a class="navbar-link" href="https://github.com/damianszczepanik/maven-cucumber-reporting">Maven</a>
+        &nbsp;&nbsp;
+    </p>
+  </div>
+</nav>
+
+</body>
+</html>
